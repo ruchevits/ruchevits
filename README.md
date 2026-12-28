@@ -6,7 +6,9 @@ It reads the structure from the code: what each part may use, and what a change 
 
 ```console
 $ spira violation list
-dependency_not_allowed  crates/domain/orders: depends on crates/adapters/storage (normal), but crates/domain may not depend on crates/adapters
+dependency_not_allowed  crates/domain/orders: depends on
+crates/adapters/storage (normal), but crates/domain may not
+depend on crates/adapters
 violations: 1 found
 ```
 
@@ -18,7 +20,9 @@ It checks an agent's action against my rules, not the agent's. Here one tries to
 
 ```console
 $ git push origin main
-myrmex: strict mode refused this command (refused `git push`): not run by agents here; a script that runs it is the same act; ask the coordinator. Nothing ran, and this refusal holds nothing.
+myrmex: strict mode refused this command (refused `git push`):
+not run by agents here; a script that runs it is the same act;
+ask the coordinator. Nothing ran, and this refusal holds nothing.
 ```
 
 [More about Myrmex](https://ruchevits.com/operating-model/myrmex/)
